@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "bluetooth_confirm": {
+        "description": "Do you want to add the WiTscale S200/S220 {name} ({address}) to Home Assistant?"
+      },
+      "user": {
+        "data": {
+          "address": "Device"
+        },
+        "description": "Select your WiTscale S200/S220"
+      }
+    },
+    "abort": {
+      "already_configured": "Device is already configured",
+      "no_devices_found": "No WiTscale S200/S220 devices found"
+    }
+  }
+}
